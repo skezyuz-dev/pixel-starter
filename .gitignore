@@ -1,0 +1,6 @@
+/target
+/.serena
+/.claude
+.env*
+HANDOFF.md
+*.pdb
