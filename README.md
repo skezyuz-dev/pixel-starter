@@ -2,6 +2,8 @@
 
 A tiny Rust and Macroquad game you can use as a starting point for a pixel game. Steer the mint creature with the arrow keys, collect gold sparks and press R to reset.
 
+![Signal Garden: the mint creature next to a gold spark](screenshots/play.png)
+
 ## Run it
 
 Install stable Rust with [rustup](https://rustup.rs/). Windows builds need the MSVC C++ build tools and Windows SDK.
